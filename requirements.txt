@@ -1,0 +1,8 @@
+pandas
+geopandas
+seaborn
+numpy
+matplotlib
+scipy
+
+# Python 3.14.7
